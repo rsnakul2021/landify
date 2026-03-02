@@ -1,0 +1,294 @@
+{
+  "party_roles_detected": {
+    "VENDOR": {
+      "label_in_document": "VENDOR",
+      "entity_name": "Mrs. MAHBOOB BEE",
+      "entity_type": "INDIVIDUAL"
+    },
+    "PURCHASER": {
+      "label_in_document": "PURCHASER",
+      "entity_name": "M/S VISHNU TECH SOFT LIMITED",
+      "entity_type": "COMPANY"
+    }
+  },
+  "mutation_events": [
+    {
+      "event_index": 1,
+      "paragraph_index": 1,
+      "event_type": "TITLE_DECLARATION",
+      "from_party": "Chairman, City Improvement Trust Board, Mysore",
+      "to_party": "Sri. D.K. Sreekantappa",
+      "from_label": null,
+      "to_label": null,
+      "date": "1982-12-28",
+      "document_number": "4594",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": "Mysore",
+      "raw_paragraph": "Whereas originally the entire Industrial Plot bearing No.21 measuring (380+418)/2 x (150+153)/2 belonged to one Sri. D.K. Sreekantappa and he has also obtained a registered Title deed dated 28-12-1982 duly executed by the Chairman, the then City Improvement Trust Board, Mysore, Registered as document No. 4594 Volume No. 3378 Book I Page 109-111 dated: 03-01-1983 before the sub-registrar, Mysore city."
+    },
+    {
+      "event_index": 2,
+      "paragraph_index": 1,
+      "event_type": "DEATH",
+      "from_party": "D.K. Sreekantappa and Smt. Rani Srikanthappa",
+      "to_party": "legal heirs",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "After the demise of D.K. Sreekantappa and his wife Smt. Rani Srikanthappa, the legal heirs have sold the portion of the property measuring East to West: 36-0 feet and North to South 153-0 feet in favour of one Sri. Thoms Paul through a registered Sale Deed."
+    },
+    {
+      "event_index": 3,
+      "paragraph_index": 1,
+      "event_type": "SALE",
+      "from_party": "legal heirs",
+      "to_party": "Sri. Thoms Paul",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": null,
+      "extent": "East to West: 36-0 feet and North to South 153-0 feet",
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "After the demise of D.K. Sreekantappa and his wife Smt. Rani Srikanthappa, the legal heirs have sold the portion of the property measuring East to West: 36-0 feet and North to South 153-0 feet in favour of one Sri. Thoms Paul through a registered Sale Deed."
+    },
+    {
+      "event_index": 4,
+      "paragraph_index": 1,
+      "event_type": "PARTITION",
+      "from_party": "legal heirs",
+      "to_party": "K.S. Sumanth and K.S. Sanjay",
+      "from_label": null,
+      "to_label": null,
+      "date": "2005-03-26",
+      "document_number": "MYN-1-17208/2004-05",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "Later all the legal heirs entered into a registered partition deed on 26-03-2005 vide registered document No. MYN-1-17208/2004-05 stored in C.D. No. MYND 40, in book-I, in the office of the sub-registrar, Mysore North. Under the said partition deed, the schedule property herein fell to the share of one K.S. Sumanth and K.S. Sanjay son of late D.K. Srikantappa."
+    },
+    {
+      "event_index": 5,
+      "paragraph_index": 1,
+      "event_type": "SALE",
+      "from_party": "K.S. Sumanth and K.S. Sanjay",
+      "to_party": "Mrs. MAHBOOB BEE",
+      "from_label": null,
+      "to_label": null,
+      "date": "2005-10-20",
+      "document_number": "MYN-1-11510/2005-2006",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "The vendors have sold the schedule property in favour of the above vendor through a registered sale deed as stated above."
+    },
+    {
+      "event_index": 6,
+      "paragraph_index": 1,
+      "event_type": "MUTATION_RECORD",
+      "from_party": "Mrs. MAHBOOB BEE",
+      "to_party": "Mrs. MAHBOOB BEE",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": "21/D",
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "The said Vendor has transferred the khatha in her name and the new number has been given as 21/D and also the vendor has applied for conversion of land from Industrial purpose to commercial purpose and the same has been ordered by the Mysore Urban Development Authority (MUDA) vide No.::11(8)::06-07 dated: 04th June 2007."
+    },
+    {
+      "event_index": 7,
+      "paragraph_index": 2,
+      "event_type": "CONFIRMATION",
+      "from_party": "Mrs. MAHBOOB BEE",
+      "to_party": "Mrs. MAHBOOB BEE",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "Whereas the Vendor is the absolute owner in possession and enjoyment of the schedule property since its acquisition and has thereby been paying taxes to the concerned authority exercising all her rights of ownership as such the Vendor is fully entitled to sell, transfer or otherwise deal with the same in any manner at her absolute discretion."
+    },
+    {
+      "event_index": 8,
+      "paragraph_index": 3,
+      "event_type": "GPA",
+      "from_party": "Mrs. MAHBOOB BEE",
+      "to_party": "her son",
+      "from_label": null,
+      "to_label": null,
+      "date": "2005-10-19",
+      "document_number": "SHV-4-00609/2005-06",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "Whereas the vendor at the time of the purchase of the schedule property, has given a registered GPA to her son on 19-10-2005, the said GPA was registered as document No. SHV-4-00609/2005-06, book-IV, stored in C.D.No. SHVD50, registered in the office of the Senior Sub-Registrar, Shivajinagar, Bangalore."
+    },
+    {
+      "event_index": 9,
+      "paragraph_index": 3,
+      "event_type": "SALE",
+      "from_party": "Mrs. MAHBOOB BEE",
+      "to_party": "M/S VISHNU TECH SOFT LIMITED",
+      "from_label": null,
+      "to_label": null,
+      "date": "2010-04-16",
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "NOW THEREFORE THIS DEED OF ABSOLUTE SALE WITNESSTH AS FOLLOWS: That in pursuance of the above and in consideration of the sum of Rs. 1,00,00,000/- (Rupees One Crore Only) paid as stated above towards the entire sale consideration by the Purchaser, the payment and receipt whereof the Vendor does hereby admit and acknowledge and thus the Vendor having received the entire sale consideration, does hereby grant, discharge, assign, convey and assure UNTO the said Purchaser all that the property, together with all ways, paths, rights, liberties, privileges, easements, profits, advantages, rights."
+    }
+  ],
+  "final_summary": {
+    "final_owner": "M/S VISHNU TECH SOFT LIMITED",
+    "previous_owner": "Mrs. MAHBOOB BEE",
+    "final_owner_type": "COMPANY",
+    "acquired_via_event": "SALE",
+    "total_extent": "25000 sq. feet",
+    "survey_numbers": [
+      "21/D"
+    ],
+    "village": "Banni Manthap \"A\" Layout",
+    "taluk": "Mandi Mohall",
+    "district": "Mysore"
+  },
+  "graph_edges": [
+    {
+      "from": "Chairman, City Improvement Trust Board, Mysore",
+      "to": "Sri. D.K. Sreekantappa",
+      "event_type": "TITLE_DECLARATION",
+      "date": "1982-12-28",
+      "document_number": "4594"
+    },
+    {
+      "from": "D.K. Sreekantappa and Smt. Rani Srikanthappa",
+      "to": "legal heirs",
+      "event_type": "DEATH",
+      "date": null,
+      "document_number": null
+    },
+    {
+      "from": "legal heirs",
+      "to": "Sri. Thoms Paul",
+      "event_type": "SALE",
+      "date": null,
+      "document_number": null
+    },
+    {
+      "from": "legal heirs",
+      "to": "K.S. Sumanth and K.S. Sanjay",
+      "event_type": "PARTITION",
+      "date": "2005-03-26",
+      "document_number": "MYN-1-17208/2004-05"
+    },
+    {
+      "from": "K.S. Sumanth and K.S. Sanjay",
+      "to": "Mrs. MAHBOOB BEE",
+      "event_type": "SALE",
+      "date": "2005-10-20",
+      "document_number": "MYN-1-11510/2005-2006"
+    },
+    {
+      "from": "Mrs. MAHBOOB BEE",
+      "to": "Mrs. MAHBOOB BEE",
+      "event_type": "MUTATION_RECORD",
+      "date": null,
+      "document_number": null
+    },
+    {
+      "from": "Mrs. MAHBOOB BEE",
+      "to": "Mrs. MAHBOOB BEE",
+      "event_type": "CONFIRMATION",
+      "date": null,
+      "document_number": null
+    },
+    {
+      "from": "Mrs. MAHBOOB BEE",
+      "to": "her son",
+      "event_type": "GPA",
+      "date": "2005-10-19",
+      "document_number": "SHV-4-00609/2005-06"
+    },
+    {
+      "from": "Mrs. MAHBOOB BEE",
+      "to": "M/S VISHNU TECH SOFT LIMITED",
+      "event_type": "SALE",
+      "date": "2010-04-16",
+      "document_number": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mrs. MAHBOOB BEE",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "M/S VISHNU TECH SOFT LIMITED",
+      "aliases": [],
+      "type": "COMPANY"
+    },
+    {
+      "name": "Sri. D.K. Sreekantappa",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Smt. Rani Srikanthappa",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. Thoms Paul",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "K.S. Sumanth",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "K.S. Sanjay",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Chairman, City Improvement Trust Board, Mysore",
+      "aliases": [],
+      "type": "GOVERNMENT"
+    },
+    {
+      "name": "Mysore Urban Development Authority (MUDA)",
+      "aliases": [],
+      "type": "GOVERNMENT"
+    }
+  ]
+}

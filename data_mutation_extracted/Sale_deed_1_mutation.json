@@ -1,0 +1,907 @@
+{
+  "party_roles_detected": {
+    "VENDOR": {
+      "label_in_document": "VENDOR",
+      "entity_name": [
+        "Sri. Dilip V Patel",
+        "Sri. Bharath R Patel",
+        "Sri. Rajesh H Patel",
+        "Sri. N.S. Endushekar"
+      ],
+      "entity_type": "INDIVIDUAL"
+    },
+    "PURCHASER": {
+      "label_in_document": "IN FAVOUR OF",
+      "entity_name": "M/s. BHAGATH HOMES PRIVATE LIMITED",
+      "entity_type": "COMPANY"
+    }
+  },
+  "mutation_events": [
+    {
+      "event_index": 1,
+      "paragraph_index": 1,
+      "event_type": "TITLE_DECLARATION",
+      "from_party": null,
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": null,
+      "document_number": null,
+      "survey_number": [
+        "74/3",
+        "76/5"
+      ],
+      "extent": "3 Acres 24 Guntas and 03 Acres 26 Guntas",
+      "village": "MAHADEVAPURA",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS, The VENDOR represents that they are the absolute owner having good, absolute, clear and marketable title to all that piece and parcel of immovable agricultural dry Land bearing Old Sy. No. 74, New Sy. No. 74/3, measuring 03 Acres 07 Guntas and Kharab 17 Guntas, totally measuring 03 Acres 24 Guntas and Old Sy. No. 76 & 76/1, New Sy. No. 76/5, measuring 03 Acres 26 Guntas, Situated at MAHADEVAPURA VILLAGE, Kasaba Hobli, Nelamangala taluk, Bengaluru Rural District, which is more fully described in the 'Schedule' hereunder and hereinafter referred to as the 'SCHEDULE PROPERTY';"
+    },
+    {
+      "event_index": 2,
+      "paragraph_index": 2,
+      "event_type": "GRANT",
+      "from_party": "Government",
+      "to_party": "Sri. Maralusiddaiah",
+      "from_label": null,
+      "to_label": null,
+      "date": "16.11.1937",
+      "document_number": "Dharkasth Order No. 13/1937-38",
+      "survey_number": "74",
+      "extent": "9 Acres 20 Guntas and Kharab 01 Acre 12 Guntas",
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS Originally the Schedule Property was granted to Sri. Maralusiddaiah, as per the Dharkasth Order bearing No. 13/1937-38, dated 16.11.1937 (as per RR No. 230), Sy.No.74, measuring 09 Acres 20 Guntas and Kharab 01 Acre 12 Guntas, totally measuring 10 Acres 32 Guntas, to the portion held by the said Sri. Maralusiddaiah and accordingly the Revenue Department issued revenue records showing that the said Sri. Maralusiddaiah is the kathedar, holder and occupant of the said land;"
+    },
+    {
+      "event_index": 3,
+      "paragraph_index": 3,
+      "event_type": "GRANT",
+      "from_party": "Government",
+      "to_party": "Sri. K. Shankar Rao",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": "Dharkasth Order No. V6/1936-37",
+      "survey_number": "76",
+      "extent": "23 Acres and Kharab 5 Acres 31 Guntas",
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS Originally the Schedule Property was granted to Sri. K. Shankar Rao S/o. Krishnoji Rao, as per the Dharkasth Order bearing No. V6/1936-37, (as per RR No. 226), Sy.No.76, measuring 23 Acres and Kharab 05 Acres 31 Guntas, totally measuring 28 Acres 31 Guntas, to the portion held by the said Sri. K. Shankar Rao and accordingly the Revenue Department issued revenue records showing that the said Sri. K. Shankar Rao is the kathedar, holder and occupant of the said land;"
+    },
+    {
+      "event_index": 4,
+      "paragraph_index": 4,
+      "event_type": "SALE",
+      "from_party": "Sri. K. Shankar Rao",
+      "to_party": "Sri. Maralusiddaiah",
+      "from_label": null,
+      "to_label": null,
+      "date": "02.03.1950",
+      "document_number": "1887/1949-50",
+      "survey_number": "76",
+      "extent": "23 Acres",
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS, the said Sri. K. Shankar Rao S/o. Krishnoji Rao executed the Sale Deed, measuring 23 Acres, in Sy.No.76, in favour of Sri. Maralusiddaiah S/o. Siddappa, Deed dated 02nd March, 1950, which is registered as Document No.1887/1949-50, of Book-I, Volume 685, at pages 193 to 194 and registered in the Office of the Sub Registrar, Nelamangala."
+    },
+    {
+      "event_index": 5,
+      "paragraph_index": 5,
+      "event_type": "MUTATION_RECORD",
+      "from_party": "Revenue Department",
+      "to_party": "Sri. Maralusiddaiah",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": "MR 5/1949-50",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS, on the basis of such Sale Deed, mutation came to be ordered and recorded in the name of Sri. Maralusiddaiah S/o. Siddappa, in respect of the above said land, vide, MR 5/1949-50 and accordingly the name of Sri. Maralusiddaiah S/o. Siddappa, came to be recorded in the RTCs."
+    },
+    {
+      "event_index": 6,
+      "paragraph_index": 6,
+      "event_type": "DEATH",
+      "from_party": "Sri. Maralusiddaiah",
+      "to_party": [
+        "Revakka",
+        "Puttamma",
+        "Gowramma",
+        "M. Revanasiddaiah",
+        "M. Siddarajappa",
+        "Mangalamma",
+        "M. Rajashekaraiah"
+      ],
+      "from_label": null,
+      "to_label": "heirs",
+      "date": "10.05.1981",
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS, Sri. Maralusiddaiah died on 10.05.1981, leaving behind his children viz., 1). Revakka, 2). Puttamma, 3). Gowramma, 4). M. Revanasiddaiah, 5). M. Siddarajappa, 6). Mangalamma and 7). M. Rajashekaraiah."
+    },
+    {
+      "event_index": 7,
+      "paragraph_index": 7,
+      "event_type": "MUTATION_RECORD",
+      "from_party": "Revenue Department",
+      "to_party": "Sri. Revanasiddaiah",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": "IHC(K) 81/1985-86",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS, after the death of Sri. Maralusiddaiah, mutation was effected in the name of his 1st son Sri. Revanasiddaiah, vide IHC(K) 81/1985-86 (as per RR No.831 and 832) and other records were transferred to his name in the registers of the Revenue Department."
+    },
+    {
+      "event_index": 8,
+      "paragraph_index": 8,
+      "event_type": "PARTITION",
+      "from_party": [
+        "Sri. M. Revanasiddaiah",
+        "Sri. M. Siddarajappa",
+        "Sri. M. Rajashekaraiah"
+      ],
+      "to_party": [
+        {
+          "name": "Sri. M. Revanasiddaiah",
+          "share": "03 Acres 07 Guntas in Sy. No. 74 and 07 Acres 26 Guntas in Sy. No. 76"
+        },
+        {
+          "name": "Sri. M. Siddarajappa",
+          "share": "03 Acres 06 Guntas in Sy. No. 74 and 07 Acres 27 Guntas in Sy. No. 76"
+        },
+        {
+          "name": "Sri. M. Rajashekaraiah",
+          "share": "03 Acres 07 Guntas in Sy. No. 74 and 07 Acres 27 Guntas in Sy. No. 76"
+        }
+      ],
+      "from_label": null,
+      "to_label": null,
+      "date": "16.05.1986",
+      "document_number": "MR No. 2/2003-04",
+      "survey_number": [
+        "74",
+        "76"
+      ],
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS, a) Sri. M. Revanasiddaiah, b). Sri. M. Siddarajappa, and c). Sri. M. Rajashekaraiah all sons of late Maralusiddaiah, have respectively entered into a Panchayath Partition Deed / Parikath dated 16th May, 1986, wherein a). measuring 03 Acres 07 Guntas out of 09 Acre 20 Guntas, in Sy. No. 74 and measuring 07 Acres 26 Guntas out of 23 Acres in Sy. No. 76 was allotted and fallen to the share of Sri. M. Revanasiddaiah, b). measuring 03 Acres 06 Guntas out of 09 Acre 20 Guntas, in Sy. No. 74 and measuring 07 Acres 27 Guntas out of 23 Acres in Sy. No. 76, was allotted and fallen to the share of Sri. M. Siddarajappa, and c). measuring 03 Acres 07 Guntas out of 09 Acre 20 Guntas, in Sy. No. 74 and measuring 07 Acres 27 Guntas out of 23 Acres in Sy. No. 76, was allotted and fallen to the share of Sri. M. Rajashekaraiah, and on the basis of the said partition deed, the mutation was effected in their names vide MR No. 2/2003-04 and other records were transferred to their names in the registers of the Revenue Department."
+    },
+    {
+      "event_index": 9,
+      "paragraph_index": 9,
+      "event_type": "RELEASE",
+      "from_party": [
+        "M.R. Sukanya",
+        "M.R. Latha",
+        "M.R. Kavitha",
+        "Smt. M.R. Hemavathi",
+        "M.R. Vasanthi"
+      ],
+      "to_party": [
+        "Sri. M. Revanasiddappa",
+        "M.R. Renukaprasad",
+        "M.R. Jayakeerthi",
+        "M.R. Vinay Kumar"
+      ],
+      "from_label": null,
+      "to_label": null,
+      "date": "07.02.2014",
+      "document_number": "MGD-1-07287/2013-14",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the Sri. M. Revanasiddaiah @ Revanasiddappa S/o. late Maralusiddaiah's 1st wife late Umadevamma's children 1). M.R. Sukanya, 2). M.R. Latha, 3). M.R. Kavitha, 4). Smt. M.R. Hemavathi, and 5). M.R. Vasanthi have executed a Release deed dated 07th February, 2014, in favour of their father 1). Sri. M. Revanasiddappa & his sons 2). M.R. Renukaprasad, 3). M.R. Jayakeerthi and 4). M.R. Vinay Kumar, which is registered as Document No. MGD-1-07287/2013-14, of Book-I, Stored in CD No. MGDD194, and registered in the Office of the Sub Registrar, Magadi, in respect of Schedule Property."
+    },
+    {
+      "event_index": 10,
+      "paragraph_index": 10,
+      "event_type": "GPA",
+      "from_party": [
+        "Sri. M. Revanasiddaiah",
+        "M.R. Renukaprasad",
+        "M.R. Jayakeerthi",
+        "M.R. Vinay Kumar"
+      ],
+      "to_party": [
+        "Sri. Dilip V Patel",
+        "Sri. Bharath R Patel",
+        "Sri. Rajesh H Patel",
+        "Sri. N.S. Endushekar"
+      ],
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": "26.02.2020",
+      "document_number": "NMG-4-00443/2019-20",
+      "survey_number": [
+        "74",
+        "76"
+      ],
+      "extent": "3 Acres 7 Guntas and 03 Acres 26 Guntas",
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS, the said 1). Sri. M. Revanasiddaiah @ Revanasiddappa and his sons 2). M.R. Renukaprasad, 3). M.R. Jayakeerthi and 4). M.R. Vinay Kumar have executed the GPA in favour of VENDOR/S 1). Sri. Dilip V Patel S/o. Vinod Kumar Patel, 2). Bharath R Patel S/o. Ravilal K Patel, 3). Rajesh H Patel S/o. Harilal P Patel and 4). N.S. Endushekar S/o. late N.C. Shivanna, GPA dated 26th February, 2020, which is registered as Document No.NMG-4-00443/2019-20, of Book-4, Stored in CD No. NMGD774, and registered in the Office of the Sub Registrar, Nelamangala, Measuring 03 Acres 07 Guntas, in Sy. No. 74 {Item No.1} and Measuring 03 Acres 26 Guntas out of 07 Acres 26 Guntas {Item No.2}."
+    },
+    {
+      "event_index": 11,
+      "paragraph_index": 11,
+      "event_type": "SURVEY_UPDATE",
+      "from_party": "Survey Department",
+      "to_party": "Sri. M. Revanasiddaiah",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": "MR No. T30/2021-22 and T31/2021-22",
+      "survey_number": [
+        "74/3",
+        "76/1"
+      ],
+      "extent": "3 Acres 7 Guntas and 07 Acres 26 Guntas",
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS, Later the survey department resurveyed the said land and assigned New Sy. No. 74/3, measuring 03 Acres 07 Guntas, vide MR No. T30/2021-22 and New Sy. No. 76/1, measuring 07 Acres 26 Guntas, vide MR No. T31/2021-22, to the portion held by the said Sri. M. Revanasiddaiah and accordingly the Revenue Department issued revenue records showing that the said Sri. M. Revanasiddaiah is the kathedar, holder and occupant of the said land;"
+    },
+    {
+      "event_index": 12,
+      "paragraph_index": 12,
+      "event_type": "SALE",
+      "from_party": [
+        "Sri. M. Revanasiddappa",
+        "M.R. Renukaprasad",
+        "M.R. Jayakeerthi",
+        "M.R. Vinay Kumar"
+      ],
+      "to_party": [
+        "Sri. Dilip V Patel",
+        "Sri. Bharath R Patel",
+        "Sri. Rajesh H Patel",
+        "Sri. N.S. Endushekar"
+      ],
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": "28.03.2022",
+      "document_number": "NMG-1-17192/2021-22",
+      "survey_number": [
+        "74/3",
+        "76/1"
+      ],
+      "extent": "3 Acres 7 Guntas and 03 Acres 26 Guntas",
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the 1). Sri. M. Revanasiddappa and his sons 2). M.R. Renukaprasad, 3). M.R. Jayakeerthi and 4). M.R. Vinay Kumar, Rep. GPA Holder and VENDORS herein 1). Sri. Dilip V Patel S/o. Vinod Kumar Patel, 2). Bharath R Patel S/o. Ravilal K Patel, 3). Rajesh H Patel S/o. Harilal P Patel and 4). N.S. Endushekar S/o. late N.C. Shivanna, have executed a Sale deed dated 28th March 2022, in favour of VENDOR/S 1). Sri. Dilip V Patel S/o. Vinod Kumar Patel, 2). Bharath R Patel S/o. Ravilal K Patel, 3). Rajesh H Patel S/o. Harilal P Patel and 4). N.S. Endushekar S/o. late N.C. Shivanna, which is registered as Document No. NMG-1-17192/2021-22, of Book-I, Stored in CD No. NMGD1293, and registered on 31.03.2022, in the Office of the Sub Registrar, Nelamangala, in respect of Schedule Property, Measuring 03 Acres 07 Guntas and Kharab 17 Guntas, in Old Sy. No. 74, New Sy. No. 74/3 {Item No.1} and (Measuring 03 Acres 26 Guntas out of 07 Acres 26 Guntas, in Old Sy. No.76, New Sy. No. 76/1 {Item No.2})."
+    },
+    {
+      "event_index": 13,
+      "paragraph_index": 13,
+      "event_type": "MUTATION_RECORD",
+      "from_party": "Revenue Department",
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": null,
+      "document_number": "M.R. No. H40/2021-2022",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": "Nelamangala",
+      "district": null,
+      "raw_paragraph": "WHEREAS the VENDOR/S pursuant to the acquisition of the above-mentioned Property had obtained the transfer of mutation records in his name in the revenue registers maintained in the office of the Thasildar, Nelamangala Taluk vide M.R. No. H40/2021-2022 and the name of the VENDOR/S has/have also been recorded in Column 9 and 12(2) of RTC and that the property tax/cess in respect of the above-mentioned property is being paid by the VENDOR/S to the jurisdictional revenue authorities."
+    },
+    {
+      "event_index": 14,
+      "paragraph_index": 14,
+      "event_type": "CONFIRMATION",
+      "from_party": "Smt. Mangalamma",
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": "17.05.2022",
+      "document_number": "NMG-1-02630/2022-23",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the Smt. Mangalamma D/o. late Maralusiddaiah also W/o. Shivarudraiah have executed a confirmation deed dated 17th May, 2022, in favour of VENDOR/S and also others, which is registered as Document No. NMG-1-02630/2022-23, of Book-I, Stored in CD No. NMGD1336, and registered on 27.05.2022, in the Office of the Sub Registrar, Nelamangala, in respect of Schedule Property."
+    },
+    {
+      "event_index": 15,
+      "paragraph_index": 15,
+      "event_type": "CONFIRMATION",
+      "from_party": [
+        "Smt. H.S. Manjamma",
+        "H.S. Shivakumar",
+        "H.S. Ravishankar",
+        "H.S. Girija",
+        "H.S. Annapoorna"
+      ],
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": "29.06.2022",
+      "document_number": "NMG-1-04458/2022-23",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the late Smt. Puttamma D/o. late Maralusiddaiah also W/o. late H.S. Siddagangaiah's children 1). Smt. H.S. Manjamma @ Manjula, 2). H.S. Shivakumar, 3). H.S. Ravishankar, 4). H.S. Girija and 5). H.S. Annapoorna, have executed a confirmation deed dated 29th June, 2022, in favour of VENDOR/S and also others, which is registered as Document No. NMG-1-04458/2022-23, of Book-I, Stored in CD No. NMGD1367, and registered on 04.07.2022, in the Office of the Sub Registrar, Nelamangala, in respect of Schedule Property."
+    },
+    {
+      "event_index": 16,
+      "paragraph_index": 16,
+      "event_type": "CONFIRMATION",
+      "from_party": "Sri. Shivakumar H.R",
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": "06.09.2022",
+      "document_number": "NMG-1-08200/2022-23",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the late Smt. Revakka D/o. late Maralusiddaiah also W/o. late Revanasiddaiah's Son Sri. Shivakumar H.R, have executed a confirmation deed dated 06th September, 2022, in favour of VENDOR/S and also others, which is registered as Document No. NMG-1-08200/2022-23, of Book-I, Stored in CD No. NMGD1424, and registered on 15.09.2022, in the Office of the Sub Registrar, Nelamangala, in respect of Schedule Property."
+    },
+    {
+      "event_index": 17,
+      "paragraph_index": 17,
+      "event_type": "CONFIRMATION",
+      "from_party": [
+        "Smt. Bhadrakalamma",
+        "Smt. M.P. Manjula",
+        "H.N. Abhishek"
+      ],
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": "06.09.2022",
+      "document_number": "NMG-1-08211/2022-23",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the late Smt. Revakka D/o. late Maralusiddaiah also W/o. late Revanasiddaiah's Daughters-in-law Smt. Bhadrakalamma W/o. late Renukappa and Smt. M.P. Manjula W/o. late Nagaraju & her minor son H.N. Abhishek have executed a confirmation deed dated 06th September, 2022, in favour of VENDOR/S and also others, which is registered as Document No. NMG-1-08211/2022-23, of Book-I, Stored in CD No. NMGD1424, and registered on 15.09.2022, in the Office of the Sub Registrar, Nelamangala, in respect of Schedule Property."
+    },
+    {
+      "event_index": 18,
+      "paragraph_index": 18,
+      "event_type": "CONFIRMATION",
+      "from_party": [
+        "Smt. Gowramma",
+        "Sri. Somashekar",
+        "Sri. H.S. Shivakumar"
+      ],
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": "03.03.2023",
+      "document_number": "NMG-1-16516/2022-23",
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the Smt. Gowramma D/o. late Maralusiddaiah also W/o. late Shivanna and sons Sri. Somashekar and Sri. H.S. Shivakumar have executed a confirmation deed dated 03rd March, 2023, in favour of VENDOR/S and also others, which is registered as Document No. NMG-1-16516/2022-23, of Book-I, Stored in CD No. NMGD1554, and registered in the Office of the Sub Registrar, Nelamangala, in respect of Schedule Property."
+    },
+    {
+      "event_index": 19,
+      "paragraph_index": 19,
+      "event_type": "SURVEY_UPDATE",
+      "from_party": "Survey Department",
+      "to_party": "Sri. Bharath R Patel",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": "76/5",
+      "extent": "3 Acres 26 Guntas",
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS, Later the survey department has assigned New Sy. No. 76/5 (old Sy. No. 76/1), measuring 03 Acres 26 Guntas, to the portion held by the said Bharath R Patel S/o. Ravilal K Patel and accordingly the Revenue Department issued revenue records showing that the said Bharath R Patel S/o. Ravilal K Patel is the kathedar, holder and occupant of the said land;"
+    },
+    {
+      "event_index": 20,
+      "paragraph_index": 20,
+      "event_type": "TITLE_DECLARATION",
+      "from_party": null,
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": null,
+      "document_number": null,
+      "survey_number": [
+        "74/3",
+        "76/5"
+      ],
+      "extent": "3 Acres 24 Guntas and 03 Acres 26 Guntas",
+      "village": "MAHADEVAPURA",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS, in this manner the VENDOR/S thus became the sole and absolute owners of the aforesaid Immovable Property being agricultural dry Land bearing Old Sy. No. 74, New Sy. No. 74/3, measuring 03 Acres 07 Guntas and Kharab 17 Guntas, totally measuring 03 Acres 24 Guntas (Three Acres and Twenty-Four Guntas) and Old Sy. No. 76 & 76/1, New Sy. No. 76/5, measuring 03 Acres 26 Guntas (Three Acres and Twenty-Six Guntas), Situated at MAHADEVAPURA VILLAGE, Kasaba Hobli, Nelamangala taluk, Bengaluru Rural District, (hereinafter referred to as \"SAID PROPERTY\")."
+    },
+    {
+      "event_index": 21,
+      "paragraph_index": 21,
+      "event_type": "ABSOLUTE_POSSESSION",
+      "from_party": null,
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": null,
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the VENDOR/S has/have been in absolute possession, enjoyment and personal cultivation of the Schedule Property from the date of its acquisition and is fully entitled to sell, transfer or otherwise deal with the same in any manner at their absolute discretion."
+    },
+    {
+      "event_index": 22,
+      "paragraph_index": 22,
+      "event_type": "TITLE_DECLARATION",
+      "from_party": null,
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": null,
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the VENDOR/S is/are the sole and absolute owners of the schedule Property and their title to the Schedule Property are good, marketable and subsisting and free from mortgages, encumbrances, attachments, court proceedings or charges of any kind and that none else has any right, title, interest or share therein and that cost of food title shall be that of Vendor."
+    },
+    {
+      "event_index": 23,
+      "paragraph_index": 23,
+      "event_type": "TITLE_DECLARATION",
+      "from_party": null,
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": null,
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the VENDOR/S has/have not entered into any agreement of arrangement for sale of the Schedule Property with anyone and have not executed any power of Attorney to deal with the Schedule Property."
+    },
+    {
+      "event_index": 24,
+      "paragraph_index": 24,
+      "event_type": "AGREEMENT_CLEARED",
+      "from_party": null,
+      "to_party": "VENDOR",
+      "from_label": null,
+      "to_label": "VENDOR",
+      "date": null,
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "WHEREAS the VENDOR/S is in need of funds to meet their immediate requirements and also purchase other properties with better facilities and hence desirous of disposing the schedule property."
+    },
+    {
+      "event_index": 25,
+      "paragraph_index": 25,
+      "event_type": "AGREEMENT_EXECUTED",
+      "from_party": "VENDOR",
+      "to_party": "PURCHASER",
+      "from_label": "VENDOR",
+      "to_label": "PURCHASER",
+      "date": null,
+      "document_number": null,
+      "survey_number": [
+        "74/3",
+        "76/5"
+      ],
+      "extent": "3 Acres 24 Guntas and 03 Acres 26 Guntas",
+      "village": "MAHADEVAPURA",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS the VENDOR/S negotiated with the PURCHASER herein for the sale of an aforesaid property being agricultural dry Land bearing Old Sy. No. 74, New Sy. No. 74/3, measuring 03 Acres 07 Guntas and Kharab 17 Guntas, totally measuring 03 Acres 24 Guntas (Three Acres and Twenty-Four Guntas) and Old Sy. No. 76 & 76/1, New Sy. No. 76/5, measuring 03 Acres 26 Guntas (Three Acres and Twenty-Six Guntas), Situated at MAHADEVAPURA VILLAGE, Kasaba Hobli, Nelamangala taluk, Bengaluru Rural District, more particularly mentioned and described in the schedule hereunder written, which for the sake of brevity shall hereinafter be referred to as \"SCHEDULE PROPERTY\"."
+    },
+    {
+      "event_index": 26,
+      "paragraph_index": 26,
+      "event_type": "SALE",
+      "from_party": "VENDOR",
+      "to_party": "PURCHASER",
+      "from_label": "VENDOR",
+      "to_label": "PURCHASER",
+      "date": "09.06.2023",
+      "document_number": null,
+      "survey_number": [
+        "74/3",
+        "76/5"
+      ],
+      "extent": "3 Acres 24 Guntas and 03 Acres 26 Guntas",
+      "village": "MAHADEVAPURA",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS the VENDOR/S has/have now agreed to sell and the PURCHASER has agreed to buy the Schedule Property for a total sale consideration of INR.2,73,00,000/- (Rupees Two Crores Seventy-Three Lakhs Only) as an absolute estate free from all encumbrances and that the VENDOR/S has/have accepted the offer of the PURCHASER and there being no legal impediment, this DEED OF ABSOLUTE SALE is made. : NOW THIS DEED OF SALE WITNESSETH AS FOLLOWS: 1. The total sale consideration of INR.2,73,00,000/- (Rupees Two Crores Seventy-Three Lakhs Only) has been paid by the PURCHASER to the VENDOR/S in the following manner; a). INR.68,25,000/- (Rupees Sixty-Eighty Lakhs and Twenty-Five Thousand Only) by way of Cheque No. 000586, dated 09.06.2023, from HDFC Bank, Seshadripuram Branch, Bengaluru. In the name of Vendor No.1, Sri. DILIP V PATEL. b). INR.68,25,000/- (Rupees Sixty-Eighty Lakhs and Twenty-Five Thousand Only) by way of Cheque No. 000587, dated 09.06.2023, from HDFC Bank, Seshadripuram Branch, Bengaluru. In the name of Vendor No. 2, Sri. BHARATH KUMAR R PATEL. For (M/s. BHAGATH HOMES PVT. LTD.) (DILIP V PATEL) (BHARATH KUMAR R PATEL) (RAJESH H PATEL) (N.S. ENDUSHEKAR) (Director/authorised signatory)"
+    }
+  ],
+  "final_summary": {
+    "final_owner": "M/s. BHAGATH HOMES PRIVATE LIMITED",
+    "previous_owner": [
+      "Sri. Dilip V Patel",
+      "Sri. Bharath R Patel",
+      "Sri. Rajesh H Patel",
+      "Sri. N.S. Endushekar"
+    ],
+    "final_owner_type": "COMPANY",
+    "acquired_via_event": "SALE",
+    "total_extent": "7 Acres 10 Guntas",
+    "survey_numbers": [
+      "74/3",
+      "76/5"
+    ],
+    "village": "MAHADEVAPURA",
+    "taluk": "Nelamangala",
+    "district": "Bengaluru Rural District"
+  },
+  "graph_edges": [
+    {
+      "from": "Government",
+      "to": "Sri. Maralusiddaiah",
+      "event_type": "GRANT",
+      "date": "16.11.1937",
+      "document_number": "Dharkasth Order No. 13/1937-38"
+    },
+    {
+      "from": "Government",
+      "to": "Sri. K. Shankar Rao",
+      "event_type": "GRANT",
+      "date": null,
+      "document_number": "Dharkasth Order No. V6/1936-37"
+    },
+    {
+      "from": "Sri. K. Shankar Rao",
+      "to": "Sri. Maralusiddaiah",
+      "event_type": "SALE",
+      "date": "02.03.1950",
+      "document_number": "1887/1949-50"
+    },
+    {
+      "from": "Revenue Department",
+      "to": "Sri. Maralusiddaiah",
+      "event_type": "MUTATION_RECORD",
+      "date": null,
+      "document_number": "MR 5/1949-50"
+    },
+    {
+      "from": "Sri. Maralusiddaiah",
+      "to": [
+        "Revakka",
+        "Puttamma",
+        "Gowramma",
+        "M. Revanasiddaiah",
+        "M. Siddarajappa",
+        "Mangalamma",
+        "M. Rajashekaraiah"
+      ],
+      "event_type": "DEATH",
+      "date": "10.05.1981",
+      "document_number": null
+    },
+    {
+      "from": "Revenue Department",
+      "to": "Sri. Revanasiddaiah",
+      "event_type": "MUTATION_RECORD",
+      "date": null,
+      "document_number": "IHC(K) 81/1985-86"
+    },
+    {
+      "from": [
+        "Sri. M. Revanasiddaiah",
+        "Sri. M. Siddarajappa",
+        "Sri. M. Rajashekaraiah"
+      ],
+      "to": [
+        {
+          "name": "Sri. M. Revanasiddaiah",
+          "share": "03 Acres 07 Guntas in Sy. No. 74 and 07 Acres 26 Guntas in Sy. No. 76"
+        },
+        {
+          "name": "Sri. M. Siddarajappa",
+          "share": "03 Acres 06 Guntas in Sy. No. 74 and 07 Acres 27 Guntas in Sy. No. 76"
+        },
+        {
+          "name": "Sri. M. Rajashekaraiah",
+          "share": "03 Acres 07 Guntas in Sy. No. 74 and 07 Acres 27 Guntas in Sy. No. 76"
+        }
+      ],
+      "event_type": "PARTITION",
+      "date": "16.05.1986",
+      "document_number": "MR No. 2/2003-04"
+    },
+    {
+      "from": [
+        "M.R. Sukanya",
+        "M.R. Latha",
+        "M.R. Kavitha",
+        "Smt. M.R. Hemavathi",
+        "M.R. Vasanthi"
+      ],
+      "to": [
+        "Sri. M. Revanasiddappa",
+        "M.R. Renukaprasad",
+        "M.R. Jayakeerthi",
+        "M.R. Vinay Kumar"
+      ],
+      "event_type": "RELEASE",
+      "date": "07.02.2014",
+      "document_number": "MGD-1-07287/2013-14"
+    },
+    {
+      "from": [
+        "Sri. M. Revanasiddaiah",
+        "M.R. Renukaprasad",
+        "M.R. Jayakeerthi",
+        "M.R. Vinay Kumar"
+      ],
+      "to": [
+        "Sri. Dilip V Patel",
+        "Sri. Bharath R Patel",
+        "Sri. Rajesh H Patel",
+        "Sri. N.S. Endushekar"
+      ],
+      "event_type": "GPA",
+      "date": "26.02.2020",
+      "document_number": "NMG-4-00443/2019-20"
+    },
+    {
+      "from": "Survey Department",
+      "to": "Sri. M. Revanasiddaiah",
+      "event_type": "SURVEY_UPDATE",
+      "date": null,
+      "document_number": "MR No. T30/2021-22 and T31/2021-22"
+    },
+    {
+      "from": [
+        "Sri. M. Revanasiddappa",
+        "M.R. Renukaprasad",
+        "M.R. Jayakeerthi",
+        "M.R. Vinay Kumar"
+      ],
+      "to": [
+        "Sri. Dilip V Patel",
+        "Sri. Bharath R Patel",
+        "Sri. Rajesh H Patel",
+        "Sri. N.S. Endushekar"
+      ],
+      "event_type": "SALE",
+      "date": "28.03.2022",
+      "document_number": "NMG-1-17192/2021-22"
+    },
+    {
+      "from": "Revenue Department",
+      "to": "VENDOR",
+      "event_type": "MUTATION_RECORD",
+      "date": null,
+      "document_number": "M.R. No. H40/2021-2022"
+    },
+    {
+      "from": "Smt. Mangalamma",
+      "to": "VENDOR",
+      "event_type": "CONFIRMATION",
+      "date": "17.05.2022",
+      "document_number": "NMG-1-02630/2022-23"
+    },
+    {
+      "from": [
+        "Smt. H.S. Manjamma",
+        "H.S. Shivakumar",
+        "H.S. Ravishankar",
+        "H.S. Girija",
+        "H.S. Annapoorna"
+      ],
+      "to": "VENDOR",
+      "event_type": "CONFIRMATION",
+      "date": "29.06.2022",
+      "document_number": "NMG-1-04458/2022-23"
+    },
+    {
+      "from": "Sri. Shivakumar H.R",
+      "to": "VENDOR",
+      "event_type": "CONFIRMATION",
+      "date": "06.09.2022",
+      "document_number": "NMG-1-08200/2022-23"
+    },
+    {
+      "from": [
+        "Smt. Bhadrakalamma",
+        "Smt. M.P. Manjula",
+        "H.N. Abhishek"
+      ],
+      "to": "VENDOR",
+      "event_type": "CONFIRMATION",
+      "date": "06.09.2022",
+      "document_number": "NMG-1-08211/2022-23"
+    },
+    {
+      "from": [
+        "Smt. Gowramma",
+        "Sri. Somashekar",
+        "Sri. H.S. Shivakumar"
+      ],
+      "to": "VENDOR",
+      "event_type": "CONFIRMATION",
+      "date": "03.03.2023",
+      "document_number": "NMG-1-16516/2022-23"
+    },
+    {
+      "from": "Survey Department",
+      "to": "Sri. Bharath R Patel",
+      "event_type": "SURVEY_UPDATE",
+      "date": null,
+      "document_number": null
+    },
+    {
+      "from": "VENDOR",
+      "to": "PURCHASER",
+      "event_type": "SALE",
+      "date": "09.06.2023",
+      "document_number": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Sri. Dilip V Patel",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. Bharath R Patel",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. Rajesh H Patel",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. N.S. Endushekar",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "M/s. BHAGATH HOMES PRIVATE LIMITED",
+      "aliases": [],
+      "type": "COMPANY"
+    },
+    {
+      "name": "Sri. Maralusiddaiah",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. K. Shankar Rao",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. Revanasiddaiah",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. M. Revanasiddappa",
+      "aliases": [
+        "Sri. Revanasiddaiah"
+      ],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "M.R. Renukaprasad",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "M.R. Jayakeerthi",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "M.R. Vinay Kumar",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Smt. Mangalamma",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Smt. H.S. Manjamma",
+      "aliases": [
+        "Smt. H.S. Manjula"
+      ],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "H.S. Shivakumar",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "H.S. Ravishankar",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "H.S. Girija",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "H.S. Annapoorna",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. Shivakumar H.R",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Smt. Bhadrakalamma",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Smt. M.P. Manjula",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "H.N. Abhishek",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Smt. Gowramma",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. Somashekar",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    }
+  ]
+}

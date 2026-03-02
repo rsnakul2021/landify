@@ -1,0 +1,202 @@
+{
+  "party_roles_detected": {
+    "DONOR": {
+      "label_in_document": "THE DONOR",
+      "entity_name": "Smt. UMADEVI. S.Y",
+      "entity_type": "INDIVIDUAL"
+    },
+    "DONEE": {
+      "label_in_document": "THE DONEE",
+      "entity_name": "Sri. VIJAYENDRA. B.Y",
+      "entity_type": "INDIVIDUAL"
+    }
+  },
+  "mutation_events": [
+    {
+      "event_index": 1,
+      "paragraph_index": 2,
+      "event_type": "SALE",
+      "from_party": "Sri. Appa Saheb Desai",
+      "to_party": "Sri. R.N. Sohan Kumar",
+      "from_label": null,
+      "to_label": null,
+      "date": "11th December 2009",
+      "document_number": "NMG-1-06117/2009-10",
+      "survey_number": "4",
+      "extent": "10 Acres 3 Guntas",
+      "village": "OBANAYKANAHALLI VILLAGE",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS, Sri. Appa Saheb Desai S/o. Bala Saheb Desai has sold the Schedule property bearing Sy. No. 4, measuring 9 Acres 27 Guntas and 16 Guntas Kharab totally measuring 10 Acres 3 Guntas, vide Sale Deed dated 11th December 2009, in respect of the Schedule Property and the deed is registered as Document No. NMG-1-06117/2009-10, Book-1, stored in CD No. NMGD146, Registered in the office of the Sub Registrar, Nelamangala, Bengaluru Rural District, in favour of DONOR Husband Sri. R.N. Sohan Kumar S/o. R.D. Nataraj, and on the basis of the said Sale deed, the mutation was effected in his name vide MR No. H6/2009-10 and other records were transferred to her name in the registers of the Revenue Department."
+    },
+    {
+      "event_index": 2,
+      "paragraph_index": 2,
+      "event_type": "MUTATION_RECORD",
+      "from_party": "Revenue Department",
+      "to_party": "Sri. R.N. Sohan Kumar",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": "MR No. H6/2009-10",
+      "survey_number": "4",
+      "extent": "10 Acres 3 Guntas",
+      "village": "OBANAYKANAHALLI VILLAGE",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS, Sri. Appa Saheb Desai S/o. Bala Saheb Desai has sold the Schedule property bearing Sy. No. 4, measuring 9 Acres 27 Guntas and 16 Guntas Kharab totally measuring 10 Acres 3 Guntas, vide Sale Deed dated 11th December 2009, in respect of the Schedule Property and the deed is registered as Document No. NMG-1-06117/2009-10, Book-1, stored in CD No. NMGD146, Registered in the office of the Sub Registrar, Nelamangala, Bengaluru Rural District, in favour of DONOR Husband Sri. R.N. Sohan Kumar S/o. R.D. Nataraj, and on the basis of the said Sale deed, the mutation was effected in his name vide MR No. H6/2009-10 and other records were transferred to her name in the registers of the Revenue Department."
+    },
+    {
+      "event_index": 3,
+      "paragraph_index": 3,
+      "event_type": "GIFT",
+      "from_party": "Sri. R.N. Sohan Kumar",
+      "to_party": "Smt. Umadevi S.Y.",
+      "from_label": null,
+      "to_label": null,
+      "date": "03rd July 2023",
+      "document_number": "NMG-1-03634/2023-24",
+      "survey_number": "4",
+      "extent": "10 Acres 3 Guntas",
+      "village": "OBANAYKANAHALLI VILLAGE",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS, Later Sri. R.N. Sohan Kumar S/o. R.D. Nataraj has Gifted the Schedule property bearing Sy. No. 4, measuring 9 Acres 27 Guntas and 16 Guntas Kharab totally measuring 10 Acres 3 Guntas, vide Gift Deed dated 03rd July 2023, in respect of the Schedule Property and the deed is registered as Document No. NMG-1-03634/2023-24, Book-1, in the office of the Sub Registrar, Nelamangala, Bengaluru Rural District, in favour of DONOR Smt. Umadevi S.Y. W/o. Sri. R.N. Sohan Kumar and on the basis of the said Gift deed, the mutation was effected in his name vide MR No. T5/2023-24 and other records were transferred to her name in the registers of the Revenue Department."
+    },
+    {
+      "event_index": 4,
+      "paragraph_index": 3,
+      "event_type": "MUTATION_RECORD",
+      "from_party": "Revenue Department",
+      "to_party": "Smt. Umadevi S.Y.",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": "MR No. T5/2023-24",
+      "survey_number": "4",
+      "extent": "10 Acres 3 Guntas",
+      "village": "OBANAYKANAHALLI VILLAGE",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS, Later Sri. R.N. Sohan Kumar S/o. R.D. Nataraj has Gifted the Schedule property bearing Sy. No. 4, measuring 9 Acres 27 Guntas and 16 Guntas Kharab totally measuring 10 Acres 3 Guntas, vide Gift Deed dated 03rd July 2023, in respect of the Schedule Property and the deed is registered as Document No. NMG-1-03634/2023-24, Book-1, in the office of the Sub Registrar, Nelamangala, Bengaluru Rural District, in favour of DONOR Smt. Umadevi S.Y. W/o. Sri. R.N. Sohan Kumar and on the basis of the said Gift deed, the mutation was effected in his name vide MR No. T5/2023-24 and other records were transferred to her name in the registers of the Revenue Department."
+    },
+    {
+      "event_index": 5,
+      "paragraph_index": 4,
+      "event_type": "MUTATION_RECORD",
+      "from_party": "Revenue Department",
+      "to_party": "Smt. Umadevi S.Y.",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": "4",
+      "extent": "10 Acres 3 Guntas",
+      "village": "OBANAYKANAHALLI VILLAGE",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS the DONOR has got the khatha of the schedule property mutated in her name in the office of the Revenue Department, Thasildar, Nelamangala stands in the name of DONOR."
+    },
+    {
+      "event_index": 6,
+      "paragraph_index": 6,
+      "event_type": "GIFT",
+      "from_party": "Smt. Umadevi S.Y.",
+      "to_party": "Sri. VIJAYENDRA. B.Y",
+      "from_label": "DONOR",
+      "to_label": "DONEE",
+      "date": "26th May 2025",
+      "document_number": null,
+      "survey_number": "4",
+      "extent": "10 Acres 3 Guntas",
+      "village": "OBANAYKANAHALLI VILLAGE",
+      "taluk": "Nelamangala",
+      "district": "Bengaluru Rural District",
+      "raw_paragraph": "WHEREAS the DONOR is obliged to the DONEE the GIFT of agricultural dry Land bearing Sy. No. 4, measuring 9 Acres 27 Guntas and 16 Guntas Kharab totally measuring 10 Acres situated at OBANAYKANAHALLI VILLAGE, Kasaba Hobli, Nelamangala taluk, Bengaluru Rural District, described in SCHEDULE PROPERTY hereto."
+    }
+  ],
+  "final_summary": {
+    "final_owner": "Sri. VIJAYENDRA. B.Y",
+    "previous_owner": "Smt. UMADEVI. S.Y",
+    "final_owner_type": "INDIVIDUAL",
+    "acquired_via_event": "GIFT",
+    "total_extent": "10 Acres 3 Guntas",
+    "survey_numbers": [
+      "4"
+    ],
+    "village": "OBANAYKANAHALLI VILLAGE",
+    "taluk": "Nelamangala",
+    "district": "Bengaluru Rural District"
+  },
+  "graph_edges": [
+    {
+      "from": "Sri. Appa Saheb Desai",
+      "to": "Sri. R.N. Sohan Kumar",
+      "event_type": "SALE",
+      "date": "11th December 2009",
+      "document_number": "NMG-1-06117/2009-10"
+    },
+    {
+      "from": "Revenue Department",
+      "to": "Sri. R.N. Sohan Kumar",
+      "event_type": "MUTATION_RECORD",
+      "date": null,
+      "document_number": "MR No. H6/2009-10"
+    },
+    {
+      "from": "Sri. R.N. Sohan Kumar",
+      "to": "Smt. Umadevi S.Y.",
+      "event_type": "GIFT",
+      "date": "03rd July 2023",
+      "document_number": "NMG-1-03634/2023-24"
+    },
+    {
+      "from": "Revenue Department",
+      "to": "Smt. Umadevi S.Y.",
+      "event_type": "MUTATION_RECORD",
+      "date": null,
+      "document_number": "MR No. T5/2023-24"
+    },
+    {
+      "from": "Revenue Department",
+      "to": "Smt. Umadevi S.Y.",
+      "event_type": "MUTATION_RECORD",
+      "date": null,
+      "document_number": null
+    },
+    {
+      "from": "Smt. Umadevi S.Y.",
+      "to": "Sri. VIJAYENDRA. B.Y",
+      "event_type": "GIFT",
+      "date": "26th May 2025",
+      "document_number": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Smt. UMADEVI. S.Y",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. VIJAYENDRA. B.Y",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. Appa Saheb Desai",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Sri. R.N. Sohan Kumar",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Revenue Department",
+      "aliases": [],
+      "type": "GOVERNMENT"
+    }
+  ]
+}

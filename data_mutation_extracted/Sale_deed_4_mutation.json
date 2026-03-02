@@ -1,0 +1,168 @@
+{
+  "party_roles_detected": {
+    "VENDOR": {
+      "label_in_document": "Proyid Power Technology Private Limited's director Mr. S.Y. Katti",
+      "entity_name": "Mr. S.Y. Katti",
+      "entity_type": "INDIVIDUAL"
+    },
+    "PURCHASER": {
+      "label_in_document": "you",
+      "entity_name": "Unnamed Purchaser",
+      "entity_type": "UNKNOWN"
+    }
+  },
+  "mutation_events": [
+    {
+      "event_index": 1,
+      "paragraph_index": 1,
+      "event_type": "INHERITANCE",
+      "from_party": "Bhimayya",
+      "to_party": "Mr. S.Y. Katti",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": "53",
+      "extent": "2-00 acres and 0-03 gunta",
+      "village": "Mahimapur",
+      "taluk": "Nelamangala",
+      "district": "Bangalore Rural",
+      "raw_paragraph": "This document sheet is issued under Government of Karnataka Order No. CMI 152 Munomu 2003 by the Karnataka Government, Registration and Stamps Department. This sheet can be used for any document. Document Sheet Price: Rs. 2/-. Date of execution: 22-09-10. Total stamp duty paid Rs. -: Mr. :- -: Pure Sale Deed :- Year two thousand ten, September month on the twenty-second day (22-09-2010) at Bangalore-560056, Peenya Industrial Area, 3rd Stage, Plot No. A23 and A24 of Proyid Power Technology Private Limited's director Mr. S.Y. Katti :- residing in Mahimapur village, Tyamagondalu Hobli, Nelamangala Taluk, Bangalore Rural District, the son of the late Bhimayya, aged about 65 years, and I along with my first wife aged about 55 years, Hanumakka, my second wife aged about 45 years, Narasamma, and my children, the first aged about 35 years, Narasimhamurthy, the second aged about 30 years, Narasimhayya, the third aged about 25 years, Manjamma, the fourth aged about 23 years, Chikkamma, the fifth aged about 21 years, Anjanappa, have all agreed and executed the pure sale deed of the land, which is as follows :- The land measuring 2-00 (two acres) and 0-03 gunta situated in Sy.No. 53 of Mahimapur village, Nelamangala Taluk, has come to me as inherited property from my father and subsequently registered in the records at the Nelamangala Taluk Tahsildar office."
+    },
+    {
+      "event_index": 2,
+      "paragraph_index": 2,
+      "event_type": "SALE",
+      "from_party": "Mr. S.Y. Katti and family",
+      "to_party": "Unnamed Purchaser",
+      "from_label": null,
+      "to_label": null,
+      "date": "22-09-2010",
+      "document_number": "DD No. 640082",
+      "survey_number": "53",
+      "extent": "2-00 acres and 0-03 gunta",
+      "village": "Mahimapur",
+      "taluk": "Nelamangala",
+      "district": "Bangalore Rural",
+      "raw_paragraph": "This document sheet is issued under Government of Karnataka Order No. CMI 152 Munomu 2003 dated 09-05-2003. Date of execution is mentioned in this document... This sheet can be used for any document. Total stamp duty paid Rs. Document Sheet Price: Rs. 2/- In accordance with the rights of ownership and in the interest of the family, we, the complete owners of the land referred to herein, acknowledge that we are wholly entitled to the said land, having registered all records pertaining to it in my name, without any claims or disputes emerging regarding this land until today. Due to some urgent financial needs for our family's expenses, as specified in the schedule, we are transferring the property mentioned herein for a current official amount of Rs. 30,00,000/- (Rupees thirty lakhs) for a pure sale, receiving the full payment of Rs. 30,00,000/- (Rupees thirty lakhs) through the DD No. 640082 dated 21-09-2010 from S.B.I. The payment has been received without any dues from you against this purchase amount of Rs. 30,00,000/- (Rupees thirty lakhs), thus transferring and assigning all rights, liabilities, interests, and ownership of the said land to you through this sale deed today. This purchase is subject to the order No. L.R.F.S.R. 1/2010-11 dated 25-08-2010 of the Bangalore District Authorities and is in accordance with the Karnataka Land Reforms Act Column 109."
+    },
+    {
+      "event_index": 3,
+      "paragraph_index": 3,
+      "event_type": "CONFIRMATION",
+      "from_party": "Mr. S.Y. Katti and family",
+      "to_party": "Unnamed Purchaser",
+      "from_label": null,
+      "to_label": null,
+      "date": "22-09-2010",
+      "document_number": null,
+      "survey_number": "53",
+      "extent": "2-00 acres and 0-03 gunta",
+      "village": "Mahimapur",
+      "taluk": "Nelamangala",
+      "district": "Bangalore Rural",
+      "raw_paragraph": "This document sheet is issued under Government of Karnataka Order No. CMI 152 Munomu 2003 dated 09-05-2003. Date of execution Karnataka Government Registration and Stamps Department. This sheet can be used for any document. Total stamp duty paid Rs. Document Sheet Price: Rs. 2/- Furthermore, you shall be the complete owner, holder, and transferee of the scheduled land, and you shall also be responsible for paying all applicable taxes including land revenue, and transfer all records such as mutation, account, and survey sketches in your name. You and your heirs shall have the right to enjoy any income, crops, minerals, water, and other benefits deriving from the land without any interference or claims from others. Having purchased the scheduled land today and registered this sale deed in your name, we assure you that there are no agreements, gifts, or inheritances executed previously to others regarding the said land. The land belongs to us, and we declare that we alone are its rightful owners without any rights or interests of third parties over it. The land is free from any encumbrances, court orders, inhibitions, seizures, debts from banks or cooperative societies and is not subject to any disputes or claims."
+    },
+    {
+      "event_index": 4,
+      "paragraph_index": 4,
+      "event_type": "UNKNOWN",
+      "from_party": "Mr. S.Y. Katti and family",
+      "to_party": "Unnamed Purchaser",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": null,
+      "extent": null,
+      "village": null,
+      "taluk": null,
+      "district": null,
+      "raw_paragraph": "Further, in case any disputes arise during your tenure over the scheduled land, we shall address the matters ourselves, incurring our own expenses, enabling your claim without hindrance from our assets."
+    },
+    {
+      "event_index": 5,
+      "paragraph_index": 5,
+      "event_type": "MUTATION_RECORD",
+      "from_party": "Mr. S.Y. Katti and family",
+      "to_party": "Unnamed Purchaser",
+      "from_label": null,
+      "to_label": null,
+      "date": null,
+      "document_number": null,
+      "survey_number": "53",
+      "extent": "2-00 acres and 0-03 gunta",
+      "village": "Mahimapur",
+      "taluk": "Nelamangala",
+      "district": "Bangalore Rural",
+      "raw_paragraph": "This document sheet is issued under Government of Karnataka Order No. CMI 152 Munomu 2003 dated 09-05-2003. The document sheet price is Rs. 2/-. The total stamp duty paid Rs. We will provide remedies for any defaults. Should we fail to address any claims, you may pursue your remedies by enforcing against our other assets to recover your losses. We have handed over to you all the documents related to the scheduled land today. The mutation, pahani, account, sketch records pertaining to the scheduled land may be transferred to your name without any objections from us. In the future, neither we nor our successors shall have any claims, liabilities, or rights over the said land, as acknowledged and executed with our full knowledge and consent, and this pure sale deed reflects that mutual agreement. The Karnataka Land Revenue (Amendment) Bill-2007 Karnataka Act No. 15/2007 states that the transaction of the property outlined in this document does not contravene the definitions stated in the new amendments to sections 192 “A” to “D” published in the Karnataka State Gazette Part IV A on 08-05-2007. It is certified that the transaction of the property outlined in this document conforms to the particulars specified in the order No. RD 56, dated 10-05-99 as detailed in circulars No. and ||. The stamp duty and registration fees have been duly paid according to the current market value of the scheduled land. The deed of sale, pahani, mutation, survey sketch, and other records have been provided to you."
+    }
+  ],
+  "final_summary": {
+    "final_owner": "Unnamed Purchaser",
+    "previous_owner": "Mr. S.Y. Katti",
+    "final_owner_type": "UNKNOWN",
+    "acquired_via_event": "SALE",
+    "total_extent": "2-00 acres and 0-03 gunta",
+    "survey_numbers": [
+      "53"
+    ],
+    "village": "Mahimapur",
+    "taluk": "Nelamangala",
+    "district": "Bangalore Rural"
+  },
+  "graph_edges": [
+    {
+      "from": "Bhimayya",
+      "to": "Mr. S.Y. Katti",
+      "event_type": "INHERITANCE",
+      "date": null,
+      "document_number": null
+    },
+    {
+      "from": "Mr. S.Y. Katti and family",
+      "to": "Unnamed Purchaser",
+      "event_type": "SALE",
+      "date": "22-09-2010",
+      "document_number": "DD No. 640082"
+    },
+    {
+      "from": "Mr. S.Y. Katti and family",
+      "to": "Unnamed Purchaser",
+      "event_type": "CONFIRMATION",
+      "date": "22-09-2010",
+      "document_number": null
+    },
+    {
+      "from": "Mr. S.Y. Katti and family",
+      "to": "Unnamed Purchaser",
+      "event_type": "UNKNOWN",
+      "date": null,
+      "document_number": null
+    },
+    {
+      "from": "Mr. S.Y. Katti and family",
+      "to": "Unnamed Purchaser",
+      "event_type": "MUTATION_RECORD",
+      "date": null,
+      "document_number": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mr. S.Y. Katti",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Bhimayya",
+      "aliases": [],
+      "type": "INDIVIDUAL"
+    },
+    {
+      "name": "Unnamed Purchaser",
+      "aliases": [],
+      "type": "UNKNOWN"
+    }
+  ]
+}

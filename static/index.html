@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF OCR & Deed Extraction</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['DM Sans', 'system-ui', 'sans-serif'] } } } }
+  </script>
+  <style>
+    .drop-zone.dragover { @apply border-emerald-500 bg-emerald-500/5; }
+    .status-enter { animation: statusEnter 0.2s ease-out; }
+    @keyframes statusEnter { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+    .table-scroll {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      overflow-y: visible;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 0.5rem;
+      border: 1px solid rgba(51, 65, 85, 1);
+    }
+    .table-scroll table {
+      width: max-content;
+      min-width: 100%;
+      table-layout: auto;
+    }
+    .table-scroll th,
+    .table-scroll td {
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 font-sans antialiased">
+  <div class="max-w-5xl mx-auto px-4 py-8 sm:py-12">
+    <header class="mb-8">
+      <h1 class="text-2xl sm:text-3xl font-semibold text-white tracking-tight">PDF OCR & Deed Extraction</h1>
+      <p class="mt-1 text-slate-400 text-sm">Upload PDFs → save to <code class="bg-slate-800 px-1 rounded">data_cleaned/</code>. Then extract mutation & ownership from saved JSON.</p>
+      <p class="mt-2 text-slate-500 text-xs">For sections 2 & 3 to show file lists, open this app at <code class="bg-slate-800 px-1 rounded">http://127.0.0.1:8000</code> or <code class="bg-slate-800 px-1 rounded">http://localhost:8000</code> (after running <code class="bg-slate-800 px-1 rounded">.\run.ps1</code>).</p>
+    </header>
+
+    <main class="space-y-10">
+      <!-- OCR: Upload PDFs -->
+      <section class="space-y-3">
+        <h2 class="text-lg font-medium text-slate-200">1. Parse PDFs</h2>
+        <input type="file" id="fileInput" accept=".pdf" multiple class="hidden" />
+        <div id="dropZone" class="drop-zone border-2 border-dashed border-slate-600 rounded-xl p-6 text-center cursor-pointer hover:border-slate-500 hover:bg-slate-800/30">
+          <p class="text-slate-400">Drag & drop PDFs or click to browse</p>
+          <p id="fileCount" class="mt-1 text-sm text-slate-500 hidden"></p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <button id="parseBtn" disabled class="px-5 py-2.5 rounded-lg bg-emerald-600 text-white font-medium disabled:opacity-40 disabled:cursor-not-allowed hover:bg-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2 focus:ring-offset-slate-950">Parse & save</button>
+          <button id="clearBtn" type="button" class="px-4 py-2.5 rounded-lg border border-slate-600 text-slate-300 hover:bg-slate-800 focus:outline-none">Clear</button>
+        </div>
+        <div id="statusSection" class="hidden">
+          <h3 class="text-sm font-medium text-slate-400 mb-2">Status</h3>
+          <ul id="statusList" class="space-y-1.5 text-sm"></ul>
+        </div>
+      </section>
+
+      <!-- Extraction: Use saved data -->
+      <section class="space-y-3 border-t border-slate-700 pt-8">
+        <h2 class="text-lg font-medium text-slate-200">2. Extract from saved data</h2>
+        <p class="text-slate-500 text-sm">Select a saved JSON file and run mutation/ownership extraction.</p>
+        <div class="flex flex-wrap items-center gap-3">
+          <select id="savedFileSelect" class="rounded-lg border border-slate-600 bg-slate-800 text-slate-200 px-4 py-2.5 min-w-[220px] focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+            <option value="">-- Select file --</option>
+          </select>
+          <button id="extractBtn" disabled class="px-5 py-2.5 rounded-lg bg-amber-600 text-white font-medium disabled:opacity-40 disabled:cursor-not-allowed hover:bg-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 focus:ring-offset-slate-950">Extract</button>
+          <span id="extractSpinner" class="hidden text-slate-400 text-sm">Extracting…</span>
+        </div>
+        <div id="extractError" class="hidden text-amber-400 text-sm"></div>
+        <p id="savedFilesHint" class="hidden text-amber-400/90 text-xs mt-1"></p>
+      </section>
+
+      <!-- Extraction results -->
+      <section id="resultsSection" class="hidden space-y-8 border-t border-slate-700 pt-8">
+        <h2 class="text-lg font-medium text-slate-200">Extraction results</h2>
+
+        <!-- Final summary -->
+        <div id="summaryCard" class="rounded-xl border border-slate-700 bg-slate-800/50 p-5">
+          <h3 class="text-sm font-medium text-slate-300 mb-3">Final ownership summary</h3>
+          <dl id="summaryList" class="grid gap-2 text-sm"></dl>
+        </div>
+
+        <!-- Transaction history table -->
+        <div>
+          <h3 class="text-sm font-medium text-slate-300 mb-3">Transaction history</h3>
+          <div class="table-scroll">
+            <table class="text-sm text-left">
+              <thead class="bg-slate-800 text-slate-300">
+                <tr>
+                  <th class="px-4 py-2 font-medium">#</th>
+                  <th class="px-4 py-2 font-medium">Para</th>
+                  <th class="px-4 py-2 font-medium">Event</th>
+                  <th class="px-4 py-2 font-medium">From</th>
+                  <th class="px-4 py-2 font-medium">To</th>
+                  <th class="px-4 py-2 font-medium">Date</th>
+                  <th class="px-4 py-2 font-medium">Document</th>
+                  <th class="px-4 py-2 font-medium">Extent</th>
+                </tr>
+              </thead>
+              <tbody id="eventsTableBody" class="divide-y divide-slate-700"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Party roles -->
+        <div>
+          <h3 class="text-sm font-medium text-slate-300 mb-3">Party roles</h3>
+          <div class="table-scroll">
+            <table class="text-sm text-left">
+              <thead class="bg-slate-800 text-slate-300">
+                <tr>
+                  <th class="px-4 py-2 font-medium">Label (in document)</th>
+                  <th class="px-4 py-2 font-medium">Entity name</th>
+                  <th class="px-4 py-2 font-medium">Type</th>
+                </tr>
+              </thead>
+              <tbody id="partiesTableBody" class="divide-y divide-slate-700"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Graph edges -->
+        <div>
+          <h3 class="text-sm font-medium text-slate-300 mb-3">Graph edges</h3>
+          <div class="table-scroll">
+            <table class="text-sm text-left">
+              <thead class="bg-slate-800 text-slate-300">
+                <tr>
+                  <th class="px-4 py-2 font-medium">From</th>
+                  <th class="px-4 py-2 font-medium">To</th>
+                  <th class="px-4 py-2 font-medium">Event</th>
+                  <th class="px-4 py-2 font-medium">Date</th>
+                  <th class="px-4 py-2 font-medium">Document</th>
+                </tr>
+              </thead>
+              <tbody id="graphTableBody" class="divide-y divide-slate-700"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- View saved mutation data (no LLM) -->
+      <section class="space-y-3 border-t border-slate-700 pt-8">
+        <h2 class="text-lg font-medium text-slate-200">3. View saved mutation data</h2>
+        <p class="text-slate-500 text-sm">Load chronological events from <code class="bg-slate-800 px-1 rounded">data_mutation_extracted/</code> without using the LLM.</p>
+        <div class="flex flex-wrap items-center gap-3">
+          <select id="mutationFileSelect" class="rounded-lg border border-slate-600 bg-slate-800 text-slate-200 px-4 py-2.5 min-w-[220px] focus:ring-2 focus:ring-sky-500 focus:border-sky-500">
+            <option value="">-- Select file --</option>
+          </select>
+          <button id="loadMutationBtn" disabled class="px-5 py-2.5 rounded-lg bg-sky-600 text-white font-medium disabled:opacity-40 disabled:cursor-not-allowed hover:bg-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 focus:ring-offset-slate-950">Load</button>
+        </div>
+        <div id="mutationError" class="hidden text-amber-400 text-sm"></div>
+        <p id="mutationFilesHint" class="hidden text-amber-400/90 text-xs mt-1"></p>
+        <div id="savedMutationSection" class="hidden">
+          <h3 class="text-sm font-medium text-slate-300 mb-3">Events (document order)</h3>
+          <div class="table-scroll">
+            <table class="text-sm text-left">
+              <thead class="bg-slate-800 text-slate-300">
+                <tr>
+                  <th class="px-4 py-2 font-medium">#</th>
+                  <th class="px-4 py-2 font-medium">Para</th>
+                  <th class="px-4 py-2 font-medium">Event</th>
+                  <th class="px-4 py-2 font-medium">From</th>
+                  <th class="px-4 py-2 font-medium">To</th>
+                  <th class="px-4 py-2 font-medium">Date</th>
+                  <th class="px-4 py-2 font-medium">Document</th>
+                  <th class="px-4 py-2 font-medium">Extent</th>
+                </tr>
+              </thead>
+              <tbody id="savedEventsTableBody" class="divide-y divide-slate-700"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    var API_BASE = window.location.origin;
+    const dropZone = document.getElementById('dropZone');
+    const fileInput = document.getElementById('fileInput');
+    const fileCount = document.getElementById('fileCount');
+    const parseBtn = document.getElementById('parseBtn');
+    const clearBtn = document.getElementById('clearBtn');
+    const statusSection = document.getElementById('statusSection');
+    const statusList = document.getElementById('statusList');
+
+    const savedFileSelect = document.getElementById('savedFileSelect');
+    const extractBtn = document.getElementById('extractBtn');
+    const extractSpinner = document.getElementById('extractSpinner');
+    const extractError = document.getElementById('extractError');
+    const resultsSection = document.getElementById('resultsSection');
+    const summaryList = document.getElementById('summaryList');
+    const eventsTableBody = document.getElementById('eventsTableBody');
+    const partiesTableBody = document.getElementById('partiesTableBody');
+    const graphTableBody = document.getElementById('graphTableBody');
+    const mutationFileSelect = document.getElementById('mutationFileSelect');
+    const loadMutationBtn = document.getElementById('loadMutationBtn');
+    const mutationError = document.getElementById('mutationError');
+    const savedMutationSection = document.getElementById('savedMutationSection');
+    const savedEventsTableBody = document.getElementById('savedEventsTableBody');
+    const savedFilesHint = document.getElementById('savedFilesHint');
+    const mutationFilesHint = document.getElementById('mutationFilesHint');
+
+    let selectedFiles = [];
+
+    function updateUI() {
+      parseBtn.disabled = selectedFiles.length === 0;
+      if (selectedFiles.length > 0) {
+        fileCount.textContent = selectedFiles.length === 1 ? '1 PDF selected' : selectedFiles.length + ' PDFs selected';
+        fileCount.classList.remove('hidden');
+      } else fileCount.classList.add('hidden');
+    }
+
+    function setFiles(files) {
+      selectedFiles = Array.from(files).filter(f => f.name.toLowerCase().endsWith('.pdf'));
+      updateUI();
+    }
+
+    var lastFileInputClick = 0;
+    dropZone.addEventListener('click', function(e) {
+      e.preventDefault();
+      if (Date.now() - lastFileInputClick < 400) return;
+      lastFileInputClick = Date.now();
+      fileInput.click();
+    });
+    dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+    dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+    dropZone.addEventListener('drop', e => { e.preventDefault(); dropZone.classList.remove('dragover'); if (e.dataTransfer.files.length) setFiles(e.dataTransfer.files); });
+    fileInput.addEventListener('change', () => { if (fileInput.files.length) setFiles(fileInput.files); });
+
+    clearBtn.addEventListener('click', () => {
+      selectedFiles = [];
+      fileInput.value = '';
+      updateUI();
+      statusSection.classList.add('hidden');
+      statusList.innerHTML = '';
+    });
+
+    function escapeHtml(s) {
+      if (s == null) return '';
+      const d = document.createElement('div');
+      d.textContent = String(s);
+      return d.innerHTML;
+    }
+
+    function addStatus(item) {
+      const li = document.createElement('li');
+      li.className = 'status-enter flex items-center gap-2';
+      li.innerHTML = item.saved
+        ? '<span class="text-emerald-400">Saved</span> <span class="text-slate-300">' + escapeHtml(item.output) + '</span>'
+        : '<span class="text-amber-400">Failed</span> <span class="text-slate-300">' + escapeHtml(item.file) + '</span> — ' + escapeHtml(item.error);
+      statusList.appendChild(li);
+    }
+
+    parseBtn.addEventListener('click', async () => {
+      if (!selectedFiles.length) return;
+      parseBtn.disabled = true;
+      statusSection.classList.remove('hidden');
+      statusList.innerHTML = '';
+      const form = new FormData();
+      selectedFiles.forEach(f => form.append('files', f));
+      try {
+        const r = await fetch(API_BASE + '/api/parse', { method: 'POST', body: form });
+        if (!r.ok) {
+          const err = await r.json().catch(() => ({}));
+          addStatus({ saved: false, file: 'Request', error: err.detail || r.statusText });
+          return;
+        }
+        const data = await r.json();
+        data.saved.forEach(s => addStatus({ saved: true, output: s.output }));
+        data.failed.forEach(f => addStatus({ saved: false, file: f.file, error: f.error }));
+        await loadSavedFiles();
+      } catch (e) {
+        addStatus({ saved: false, file: 'Request', error: e.message });
+      } finally {
+        parseBtn.disabled = false;
+        updateUI();
+      }
+    });
+
+    async function loadSavedFiles() {
+      savedFilesHint.classList.add('hidden');
+      savedFilesHint.textContent = '';
+      try {
+        const r = await fetch(API_BASE + '/api/saved-files');
+        if (!r.ok) throw new Error(r.statusText);
+        const data = await r.json();
+        const files = data.files || [];
+        savedFileSelect.innerHTML = '<option value="">-- Select file --</option>' + files.map(function(f) { return '<option value="' + escapeHtml(f.id) + '">' + escapeHtml(f.name) + '</option>'; }).join('');
+        extractBtn.disabled = files.length === 0 || !savedFileSelect.value;
+      } catch (e) {
+        savedFileSelect.innerHTML = '<option value="">-- Select file --</option>';
+        extractBtn.disabled = true;
+        savedFilesHint.textContent = 'Could not load file list. Open this page at http://127.0.0.1:8000 (run .\\run.ps1 first).';
+        savedFilesHint.classList.remove('hidden');
+      }
+    }
+    savedFileSelect.addEventListener('change', () => { extractBtn.disabled = !savedFileSelect.value; });
+
+    function normalizeExtentAcreGuntas(s) {
+      if (!s || typeof s !== 'string') return s;
+      const m = s.match(/(\d+)\s*acre[s]?\s*(\d+)\s*gunta[s]?/i);
+      if (!m) return s;
+      let acres = parseInt(m[1], 10);
+      let guntas = parseInt(m[2], 10);
+      if (guntas >= 40) {
+        acres += Math.floor(guntas / 40);
+        guntas = guntas % 40;
+      }
+      const repl = acres + ' Acre' + (acres !== 1 ? 's' : '') + ' ' + guntas + ' Gunta' + (guntas !== 1 ? 's' : '');
+      return s.substring(0, m.index) + repl + s.substring(m.index + m[0].length).trim();
+    }
+    function renderResults(extraction) {
+      const sum = extraction.final_summary || {};
+      const keys = ['final_owner', 'final_owner_type', 'acquired_via_event', 'previous_owner', 'total_extent', 'village', 'taluk', 'district'];
+      summaryList.innerHTML = keys.map(k => {
+        let v = sum[k];
+        if (k === 'total_extent' && v) v = normalizeExtentAcreGuntas(String(v));
+        if (Array.isArray(v)) return '<div><dt class="text-slate-500">' + escapeHtml(k) + '</dt><dd class="text-slate-200">' + (v.length ? v.join(', ') : '—') + '</dd></div>';
+        return '<div><dt class="text-slate-500">' + escapeHtml(k) + '</dt><dd class="text-slate-200">' + (v != null && v !== '' ? escapeHtml(String(v)) : '—') + '</dd></div>';
+      }).join('');
+      if (sum.survey_numbers && sum.survey_numbers.length) {
+        summaryList.innerHTML += '<div><dt class="text-slate-500">survey_numbers</dt><dd class="text-slate-200">' + escapeHtml(sum.survey_numbers.join(', ')) + '</dd></div>';
+      }
+
+      const events = extraction.mutation_events || [];
+      eventsTableBody.innerHTML = (events.length ? events.map((e, i) => '<tr class="bg-slate-800/30"><td class="px-4 py-2">' + (i + 1) + '</td><td class="px-4 py-2">' + (e.paragraph_index != null ? escapeHtml(String(e.paragraph_index)) : '—') + '</td><td class="px-4 py-2">' + escapeHtml(e.event_type || '') + '</td><td class="px-4 py-2">' + escapeHtml(e.from_party || '') + '</td><td class="px-4 py-2">' + escapeHtml(e.to_party || '') + '</td><td class="px-4 py-2">' + escapeHtml(e.date || '') + '</td><td class="px-4 py-2">' + escapeHtml(e.document_number || '') + '</td><td class="px-4 py-2">' + escapeHtml(normalizeExtentAcreGuntas(e.extent || '')) + '</td></tr>').join('') : '<tr><td colspan="8" class="px-4 py-4 text-slate-500">No events</td></tr>');
+
+      const parties = extraction.party_roles_detected || [];
+      partiesTableBody.innerHTML = parties.map(p => '<tr class="bg-slate-800/30"><td class="px-4 py-2">' + escapeHtml(p.label_in_document || '') + '</td><td class="px-4 py-2">' + escapeHtml(p.entity_name || '') + '</td><td class="px-4 py-2">' + escapeHtml(p.entity_type || '') + '</td></tr>').join('') || '<tr><td colspan="3" class="px-4 py-4 text-slate-500">None</td></tr>';
+
+      const edges = extraction.graph_edges || [];
+      graphTableBody.innerHTML = edges.map(g => '<tr class="bg-slate-800/30"><td class="px-4 py-2">' + escapeHtml(g.from || '') + '</td><td class="px-4 py-2">' + escapeHtml(g.to || '') + '</td><td class="px-4 py-2">' + escapeHtml(g.event_type || '') + '</td><td class="px-4 py-2">' + escapeHtml(g.date || '') + '</td><td class="px-4 py-2">' + escapeHtml(g.document_number || '') + '</td></tr>').join('') || '<tr><td colspan="5" class="px-4 py-4 text-slate-500">None</td></tr>';
+    }
+
+    async function loadMutationFiles() {
+      mutationFilesHint.classList.add('hidden');
+      mutationFilesHint.textContent = '';
+      try {
+        const r = await fetch(API_BASE + '/api/mutation-extracted-files');
+        if (!r.ok) throw new Error(r.statusText);
+        const data = await r.json();
+        const files = data.files || [];
+        mutationFileSelect.innerHTML = '<option value="">-- Select file --</option>' + files.map(function(f) { return '<option value="' + escapeHtml(f.id) + '">' + escapeHtml(f.name) + '</option>'; }).join('');
+        loadMutationBtn.disabled = files.length === 0 || !mutationFileSelect.value;
+      } catch (e) {
+        mutationFileSelect.innerHTML = '<option value="">-- Select file --</option>';
+        loadMutationBtn.disabled = true;
+        mutationFilesHint.textContent = 'Could not load file list. Open this page at http://127.0.0.1:8000 (run .\\run.ps1 first).';
+        mutationFilesHint.classList.remove('hidden');
+      }
+    }
+    mutationFileSelect.addEventListener('change', () => { loadMutationBtn.disabled = !mutationFileSelect.value; });
+
+    loadMutationBtn.addEventListener('click', async () => {
+      const filename = mutationFileSelect.value;
+      if (!filename) return;
+      mutationError.classList.add('hidden');
+      mutationError.textContent = '';
+      try {
+        const r = await fetch(API_BASE + '/api/mutation-extracted?filename=' + encodeURIComponent(filename));
+        if (!r.ok) {
+          const d = await r.json().catch(() => ({}));
+          mutationError.textContent = d.detail || r.statusText || 'Load failed';
+          mutationError.classList.remove('hidden');
+          return;
+        }
+        const data = await r.json();
+        const extraction = data.extraction || data;
+        const events = extraction.mutation_events || [];
+        savedEventsTableBody.innerHTML = events.map((e, i) => '<tr class="bg-slate-800/30"><td class="px-4 py-2">' + (i + 1) + '</td><td class="px-4 py-2">' + (e.paragraph_index != null ? escapeHtml(String(e.paragraph_index)) : '—') + '</td><td class="px-4 py-2">' + escapeHtml(e.event_type || '') + '</td><td class="px-4 py-2">' + escapeHtml(e.from_party || '') + '</td><td class="px-4 py-2">' + escapeHtml(e.to_party || '') + '</td><td class="px-4 py-2">' + escapeHtml(e.date || '') + '</td><td class="px-4 py-2">' + escapeHtml(e.document_number || '') + '</td><td class="px-4 py-2">' + escapeHtml(normalizeExtentAcreGuntas(e.extent || '')) + '</td></tr>').join('') || '<tr><td colspan="8" class="px-4 py-4 text-slate-500">No events</td></tr>';
+        savedMutationSection.classList.remove('hidden');
+      } catch (e) {
+        mutationError.textContent = e.message || 'Request failed';
+        mutationError.classList.remove('hidden');
+      }
+    });
+
+    extractBtn.addEventListener('click', async () => {
+      const filename = savedFileSelect.value;
+      if (!filename) return;
+      extractBtn.disabled = true;
+      extractSpinner.classList.remove('hidden');
+      extractError.classList.add('hidden');
+      extractError.textContent = '';
+      try {
+        const r = await fetch(API_BASE + '/api/extract', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ filename }) });
+        const data = await r.json();
+        if (!r.ok) {
+          extractError.textContent = data.detail || r.statusText || 'Extraction failed';
+          extractError.classList.remove('hidden');
+          return;
+        }
+        resultsSection.classList.remove('hidden');
+        renderResults(data.extraction || data);
+      } catch (e) {
+        extractError.textContent = e.message || 'Request failed';
+        extractError.classList.remove('hidden');
+      } finally {
+        extractBtn.disabled = false;
+        extractSpinner.classList.add('hidden');
+      }
+    });
+
+    loadSavedFiles();
+    loadMutationFiles();
+  </script>
+</body>
+</html>
